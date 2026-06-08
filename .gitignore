@@ -1,0 +1,17 @@
+# local agent / tooling
+.claude/
+.env
+.env.*
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# run artifacts / datasets / logs
+output/
+data/
+*.log
+*.jsonl
